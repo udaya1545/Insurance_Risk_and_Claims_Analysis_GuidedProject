@@ -18,7 +18,7 @@ Insurance policy and claim records, including claim amount, claim frequency, car
 - **Power BI:** interactive dashboard with KPI cards, donut, bar, column, area and pie charts, a matrix and a measure selector
 
 ## Dashboard Preview
-![Dashboard](images/dashboard.png)
+![Dashboard](images/image.png)
 
 ## Key Findings
 **Overall performance**
