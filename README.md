@@ -51,4 +51,4 @@ Insurance policy and claim records, including claim amount, claim frequency, car
 2. Open it in Power BI Desktop (free from Microsoft)
 
 ## Author
-Udayasree Thirumala
+Udayasree T
